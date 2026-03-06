@@ -1,0 +1,20 @@
+{"timestamp":"2026-03-06T11:35:20.389651Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-06T11:35:20.393632Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/rocket_pipeline.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-06T11:35:20.465435Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:20.476440Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:20.476840Z","level":"info","event":"Current task name:download_images","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:20.477149Z","level":"info","event":"Dag name:rocket_launch_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:22.730679Z","level":"info","event":"Downloaded electron_image_20190705175640.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:24.894410Z","level":"info","event":"Downloaded falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:26.566715Z","level":"info","event":"Downloaded firefly_alpha_l_image_20240605174156.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:28.492624Z","level":"info","event":"Downloaded falcon_9_image_20230807133459.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:30.338864Z","level":"info","event":"Downloaded falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:32.098492Z","level":"info","event":"Downloaded falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:34.374907Z","level":"info","event":"Downloaded falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:37.872944Z","level":"info","event":"Downloaded falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:40.151162Z","level":"info","event":"Downloaded spectrum_on_the_image_20250321072643.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:42.502689Z","level":"info","event":"Downloaded soyuz_2.1a_image_20230805184309.jpg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:42.505716Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-06T11:35:42.576888Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:42.580667Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:35:42.582004Z","level":"info","event":"Task operator:<Task(PythonOperator): download_images>","logger":"task.stdout"}

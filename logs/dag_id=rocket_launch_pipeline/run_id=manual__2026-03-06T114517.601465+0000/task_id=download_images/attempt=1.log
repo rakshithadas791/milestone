@@ -1,0 +1,33 @@
+{"timestamp":"2026-03-06T11:45:33.772149Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-06T11:45:33.776765Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/rocket_pipeline.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-06T11:45:33.795149Z","level":"warning","event":"The `airflow.operators.python.PythonOperator` attribute is deprecated. Please use `'airflow.providers.standard.operators.python.PythonOperator'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/rocket_pipeline.py","lineno":2,"logger":"py.warnings"}
+{"timestamp":"2026-03-06T11:45:33.829000Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:33.829400Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:33.829760Z","level":"info","event":"Current task name:download_images","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:33.830016Z","level":"info","event":"Dag name:rocket_launch_pipeline","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:33.832444Z","level":"info","event":"Loaded 10 launches from /opt/airflow/data/launches.json","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:33.832735Z","level":"info","event":"Downloading https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg -> /opt/airflow/data/images/electron_image_20190705175640.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:37.227218Z","level":"info","event":"  Saved: electron_image_20190705175640.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:37.228076Z","level":"info","event":"Downloading https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png -> /opt/airflow/data/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:40.102681Z","level":"info","event":"  Saved: falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:40.105401Z","level":"info","event":"Downloading https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/firefly_alpha_l_image_20240605174156.jpeg -> /opt/airflow/data/images/firefly_alpha_l_image_20240605174156.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:43.170065Z","level":"info","event":"  Saved: firefly_alpha_l_image_20240605174156.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:43.170440Z","level":"info","event":"Downloading https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg -> /opt/airflow/data/images/falcon_9_image_20230807133459.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:45.933469Z","level":"info","event":"  Saved: falcon_9_image_20230807133459.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:45.934016Z","level":"info","event":"Downloading https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png -> /opt/airflow/data/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:48.495254Z","level":"info","event":"  Saved: falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:48.496544Z","level":"info","event":"Downloading https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png -> /opt/airflow/data/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:50.865195Z","level":"info","event":"  Saved: falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:50.865916Z","level":"info","event":"Downloading https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png -> /opt/airflow/data/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:53.102269Z","level":"info","event":"  Saved: falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:53.123508Z","level":"info","event":"Downloading https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png -> /opt/airflow/data/images/falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:55.760046Z","level":"info","event":"  Saved: falcon2520925_image_20221009234147.png","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:55.761086Z","level":"info","event":"Downloading https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/spectrum_on_the_image_20250321072643.jpeg -> /opt/airflow/data/images/spectrum_on_the_image_20250321072643.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:57.964311Z","level":"info","event":"  Saved: spectrum_on_the_image_20250321072643.jpeg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:45:57.966924Z","level":"info","event":"Downloading https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/soyuz_2.1a_image_20230805184309.jpg -> /opt/airflow/data/images/soyuz_2.1a_image_20230805184309.jpg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:46:00.583963Z","level":"info","event":"  Saved: soyuz_2.1a_image_20230805184309.jpg","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:46:00.585790Z","level":"info","event":"Image download process completed.","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:46:00.589659Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-06T11:46:00.671078Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:46:00.672373Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-06T11:46:00.675256Z","level":"info","event":"Task operator:<Task(PythonOperator): download_images>","logger":"task.stdout"}
